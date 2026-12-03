@@ -1,0 +1,33 @@
+{
+  "info": {
+    "_postman_id": "2f19d7b8-3123-4d5f-9f27-1015399440002",
+    "name": "COMP3123 Lab Test 2 - OpenWeatherMap",
+    "description": "Current weather request for the React weather dashboard. Set the apiKey collection variable before sending.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "apiKey", "value": "YOUR_OPENWEATHERMAP_API_KEY", "type": "string" },
+    { "key": "city", "value": "Toronto", "type": "string" }
+  ],
+  "item": [
+    {
+      "name": "Toronto current weather",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.openweathermap.org/data/2.5/weather?q={{city}}&appid={{apiKey}}&units=metric",
+          "protocol": "https",
+          "host": ["api", "openweathermap", "org"],
+          "path": ["data", "2.5", "weather"],
+          "query": [
+            { "key": "q", "value": "{{city}}" },
+            { "key": "appid", "value": "{{apiKey}}" },
+            { "key": "units", "value": "metric" }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
